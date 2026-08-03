@@ -1,243 +1,148 @@
-# Django & Web Development Knowledge Base
+# Knowledge Base
 
-This Obsidian vault is configured as a **second brain for Django project documentation and course learning**. It combines knowledge management with productivity tracking, inspired by Niklas Luhmann's **Zettelkasten** system.
+This Obsidian vault supports technical learning, course notes, reusable engineering knowledge, and project documentation. It began as a Django/web-development second brain and now has a structured study database for FrontEnd, Backend, System, Research, and AI topics.
 
-## 🎯 Primary Use Cases
+Start at [[000 📇Index]], the central hub for lists, maps, study notes, and Dataview dashboards.
 
-1. **Django Project Documentation** - Complete documentation for your Django projects
-2. **Course Notes** - Track learning progress through Django, Python, and web development courses
-3. **Technical Knowledge Base** - Store how-tos, code snippets, and solutions to common problems
-4. **Idea Capture** - Quick capture for ideas, tasks, and references
+## Current structure
 
----
-
-## 📁 Directory Structure
-
-```
+```text
 Knowledge Base/
-├── 00📬 Inbox/              # New notes land here before processing
-├── 02💡 Bits/               # Atomic notes (smallest knowledge units)
-├── 03🧰 KnowledgeBase/      # HowTos, tutorials, runbooks, code snippets
-├── 04🌍 Sources/            # External sources (videos, blogs, podcasts)
-├── 05📚 Books/              # Literature notes from books
-├── 06📓 Study/              # Course notes (Django, Python, certifications)
-├── 07📆 Journal/            # Daily, weekly, monthly, yearly notes
-├── 08🤹 Projects/           # Django project documentation
-├── 09🧑 People/             # Instructors, authors, collaborators
-├── 10 attachments/          # Images, PDFs, diagrams
-├── _templates/              # Tech entry templates
-├── Templates/               # Note templates
-└── .obsidian/               # Obsidian configuration
+├── 02💡 Bits/                 # Small, durable atomic notes
+├── 03🧰 KnowledgeBase/        # How-tos, runbooks, snippets, and reference notes
+├── 04🌍 Sources/              # Notes about external articles, videos, podcasts, and papers
+├── 06📓 Study/                # Course and topic notes; active learning system
+│   ├── 📓Study Notes.md       # Study DB: category-to-topic map
+│   ├── AI/  Backend/  FrontEnd/  Research/  System/
+├── 07📆 Journal/              # Daily, weekly, monthly, and yearly notes
+├── 08🤹 Projects/             # Project documentation (currently empty)
+├── Tech KB/                   # Structured technology reference index and entries
+├── Templates/                 # Core Templates and Templater templates
+├── scripts/                   # Templater user scripts
+└── .obsidian/                 # Obsidian configuration and plugins
 ```
 
+Older documentation may mention `00📬 Inbox/`, `05📚 Books/`, `09🧑 People/`, `10 attachments/`, or `_templates/`. Those are not active folders. Use the paths above for new notes.
+
+## Learning workflow
+
+```text
+000 📇Index → 06📓 Study/📓Study Notes → category → topic index → course notes
+```
+
+Each technology/topic gets its own folder and index, for example:
+
+```text
+06📓 Study/AI/MCP-ACP/
+├── _MCP-ACP Index.md
+└── <course or resource notes>.md
+```
+
+Topic indexes contain an overview, course/resource table, Dataview list of notes in their folder, and a learning checklist. Put each course note in its topic folder so it appears automatically in that topic index.
+
+`06📓 Study/📓Study Notes.md` is a manually maintained five-column table. When starting a new topic, add its index link in the matching category: `FrontEnd`, `Backend`, `System`, `Research`, or `AI`.
+
+### Durable knowledge
+
+- `02💡 Bits/`: one concept, decision, or pattern per note.
+- `03🧰 KnowledgeBase/`: reusable instructions, troubleshooting, code examples, and runbooks.
+- `Tech KB/`: structured, long-lived technology entries and master index.
+- `04🌍 Sources/`: source notes, your interpretation, and links to extracted concepts.
+
+The learning loop is: course/source note → durable Bit note → reusable Knowledge Base note when appropriate → links between related notes.
+
+## Course-note convention
+
+Use `Templates/Study Course Note.md` as a starter, then place the created note in the right topic folder. Use this frontmatter convention:
+
+```yaml
 ---
-
-## 🚀 Quick Start
-
-### 1. Open the Vault
-Download this repository and open it as a vault in Obsidian.
-
-### 2. Start Documenting Your Django Project
-```
-08🤹 Projects/
-└── YourProject/
-    ├── YourProject.md       # Main overview note
-    ├── Setup.md            # Installation guide
-    └── Features/           # Feature documentation
-```
-
-### 3. Track Your Course Progress
-```
-06📓 Study/
-└── django/
-    ├── Django Course Name.md
-    └── Key Concepts.md
-```
-
-### 4. Capture Quick Tasks & Ideas
-- **Alt+C** - QuickAdd for tasks, ideas, bookmarks
-- Check [[001 ✔️ToDo]] for all open tasks
-- Check [[002 💭Top of Mind]] for short-term ideas
-
+type: course-note
+category: AI
+tech: Topic name
+course: Course or resource title
+platform: Provider or source
+started: 2026-08-03
+status: in-progress
+tags: [study, course, ai, topic-tag]
 ---
-
-## 📝 Note Types
-
-### #💡 [[📃bit notes]] (Atomic Notes)
-Smallest units of knowledge - single concepts, patterns, or ideas.
-- One concept per note
-- Link to related notes
-- Use for Django patterns, Python concepts, architecture decisions
-
-### #🧰 [[📃Knowledge Base Notes]]
-Practical how-tos, tutorials, runbooks, and code snippets.
-- Step-by-step guides
-- Command references
-- Configuration examples
-- Troubleshooting guides
-
-### #🌍 [[📃Source Notes]]
-External content with metadata and your remarks.
-
-**Categories:**
-- `#🌍/🎬` - Video / YouTube / Movie
-- `#🌍/💻` - Website / Blog
-- `#🌍/🎧` - Podcast
-- `#🌍/📖` - Magazine Article
-- `#🌍/📃` - Scientific Papers
-- `#🌍/📅` - Events / Presentations / Workshops / Webinars
-
-### #📚 [[📃literature notes]]
-Notes from books and technical literature.
-- Import from Goodreads using [goodsidian](https://github.com/selfire1/goodsidian) ^866cdf
-- Chapter summaries
-- Key concepts and quotes
-
-### #🧑 [[📃people notes]]
-Authors, instructors, collaborators, and contacts.
-- Links to their work (books, courses, projects)
-- Collaboration history
-- Contact information
-
-### [[📃daily notes]]
-Daily work logs, tasks, and meeting notes.
-- Tasks for the day
-- Meeting notes ([[📃Meeting Notes]])
-- Progress on Django projects
-- Weekly summaries → Monthly → Yearly (e.g., [[2021]])
-
-### [[🤹Projects]]
-Active project documentation with:
-- Project overview
-- Architecture diagrams
-- Setup instructions
-- Feature documentation
-- API references
-- Deployment guides
-
----
-
-## 🔄 Workflow
-
-### Capture → Process → Organize
-
-1. **Capture** (Inbox)
-   - New ideas, tasks, links → `00📬 Inbox/`
-   - Use QuickAdd (Alt+C) for fast capture
-   - Add to [[001 ✔️ToDo]] or [[002 💭Top of Mind]]
-
-2. **Process** (Study & Extract)
-   - Review inbox items
-   - Edit and refine notes
-   - Extract key concepts to atomic notes
-
-3. **Organize** (File & Link)
-   - Move to appropriate folder
-   - Add tags and metadata
-   - Create backlinks to related notes
-   - Update [[000 📇Index]] if needed
-
-### Django Project Documentation Flow
-
-```
-New Project → Create folder in 08🤹 Projects/
-           → Create main project note
-           → Document architecture
-           → Add setup guide
-           → Document features/modules
-           → Link to related study notes & people
 ```
 
-### Course Learning Flow
+Add a backlink to the topic index at the top of the note:
 
-```
-Start Course → Create note in 06📓 Study/
-            → Take notes per module
-            → Extract concepts to 02💡 Bits/
-            → Create how-tos in 03🧰 KnowledgeBase/
-            → Link to relevant projects
+```markdown
+[[06📓 Study/AI/Topic name/_Topic name Index|← Topic name index]]
 ```
 
----
+Write one section per module or lesson. Keep observations and progress in the course note; extract material that will help future work into linked Bits or Knowledge Base notes. Use `[[wikilinks]]` internally and normal Markdown links for external URLs.
 
-## 🏷️ Tagging System
+### Example: Spec-driven development
 
-### Technology Tags
-| Tag | Purpose |
-|-----|---------|
-| `#tech-kb` | Technology knowledge base entries |
-| `#django` | Django-related notes |
-| `#python` | Python-related notes |
-| `#drf` | Django REST Framework |
-| `#frontend` | Frontend technologies |
-| `#database` | Database notes |
-| `#devops` | Deployment, Docker, CI/CD |
+For a course on SpecKit and OpenSpec, use the **AI** category:
 
-### Note Type Tags
-| Tag | Purpose |
-|-----|---------|
-| `#💡` | Bit notes (atomic ideas) |
-| `#🧰` | Knowledge Base notes |
-| `#📚` | Book/literature notes |
-| `#🧑` | People notes |
-| `#todo` | Tasks to work on |
-| `#course` | Course-related notes |
+```text
+06📓 Study/AI/Spec Driven Development/
+├── _Spec Driven Development Index.md
+└── Spec-driven development with SpecKit and OpenSpec.md
+```
 
----
+Adapt an existing AI index such as `06📓 Study/AI/MCP-ACP/_MCP-ACP Index.md`; update its metadata and Dataview path, add its link in the AI column of `📓Study Notes`, then create the course note in the same folder. Suggested modules: principles; requirements and acceptance criteria; SpecKit workflow; OpenSpec workflow; comparison; a small feature; review and iteration; reusable checklist.
 
-## 🛠️ Configuration
+## Templates and automation
 
-### Theme
-- **Dracula** - https://draculatheme.com/obsidian
+`Templates/` is configured for both the core Templates plugin and Templater.
 
-### Core Plugins
-- File Explorer, Search, Quick Switcher
-- Graph View, Backlinks, Tag Pane
-- Page Preview, Starred, Command Palette
-- Templates, Outline, Workspaces
-- File Recovery, Open in Default App
+- Use core **Templates** for static templates.
+- Use **Templater** for templates containing `<% ... %>` code.
+- `Templates/quickadd.md` is a custom Templater capture menu using `scripts/QuickAdd.js`; it is not the QuickAdd community plugin.
 
-### Community Plugins
-- **Advanced Tables** - Table editing
-- **Calendar** - Date navigation
-- **Editor Syntax Highlight** - Code highlighting
-- **Find Unlinked Files** - Orphan detection
-- **Hotkeys for Templates** - Quick insertion
-- **Kindle Highlights** - Import Kindle notes
-- **Obsidian Git** - Version control backup
-- **PDF Highlights** - PDF annotation import
-- **Periodic Notes** - Daily/weekly/monthly notes
-- **Templater** - Advanced templating
-- **QuickAdd** - Rapid note/task capture
+`Study Notes Template and Plugin Cleanup Plan.md` is a proposed, safety-first migration plan. It describes automated course placement, topic creation, and Study DB updates, but those workflows are not yet implemented. Create the folders and Study DB links manually until the plan has been implemented and tested.
 
----
+## Plugins
 
-## 🔗 Entry Point
+### Enabled community plugins
 
-Start from the [[000 📇Index]] - it links to all maps, lists, and journal entries. In graph view, it's the central hub of everything.
+| Plugin | Practical use |
+| --- | --- |
+| Dataview | Dynamic tables/lists from frontmatter; powers study indexes and dashboards. |
+| Templater | Dynamic templates and JavaScript user scripts. |
+| Advanced Tables | Easier Markdown table editing with Tab/Enter navigation. |
+| Calendar | Calendar navigation and daily-note creation. |
+| Periodic Notes | Daily, weekly, and monthly notes in `07📆 Journal/`. |
+| Obsidian Git | Git backup commands; startup pull is enabled, automatic saves are off. |
+| Hotkeys for Templates | Shortcuts for individual core or Templater templates. |
+| Find Unlinked Files | Finds orphaned notes and unresolved links; review results before deleting. |
+| PDF Highlights | Extracts PDF annotations into notes with page links. |
+| Image in Editor | Renders images, embeds, PDFs, and iframes while editing. |
+| Editor Syntax Highlight | Highlights fenced code blocks in edit mode. |
+| Emoji Toolbar | Searches for and inserts emoji. |
 
-## 📚 Additional Resources
+Kindle Highlights is installed but disabled. Its configured target folder does not currently exist, so correct that path before enabling it.
 
-- [Obsidian Forum - Share & Showcase](https://forum.obsidian.md/c/share-showcase/9)
-- [QuickAdd Templater Templates](https://github.com/chhoumann/Templater_Templates) ^e972a8
-- [Goodsidian (Goodreads Import)](https://github.com/selfire1/goodsidian)
+Relevant enabled core plugins include Search, Quick Switcher, File Explorer, Graph, Backlinks, Outgoing Links, Tags, Page Preview, Canvas, Templates, Daily Notes, Bookmarks, Command Palette, Outline, File Recovery, and Bases. The Properties plugin is disabled, but YAML frontmatter is still used throughout the vault and is necessary for Dataview.
 
----
+## Known configuration drift
 
-## 💡 Tips for Django Documentation
+- Core Daily Notes references an old folder/template. Periodic Notes is the intended journal system, but its configured daily template name also does not match the current file.
+- The custom capture menu references old filenames and missing targets. Do not assume an old `Alt+C` QuickAdd shortcut works.
+- Find Unlinked Files ignores the former `10📎 attachments/` path rather than the current structure.
+- Obsidian Git is configured for `master` and `origin`; verify both before enabling automatic pushes.
+- Follow the cleanup plan: back up/commit, change one setting at a time, and test before retiring templates.
 
-1. **Use Code Blocks** - Always specify language for syntax highlighting
-   ```python
-   # Your Django code here
-   ```
+## Writing conventions
 
-2. **Create Architecture Diagrams** - Use Mermaid syntax
-   ```mermaid
-   graph TD
-       A[Client] --> B[Django]
-       B --> C[Database]
-   ```
+- Use clear note titles and `[[wikilinks]]` for vault notes.
+- Maintain `type`, `category`, `tech`, `status`, and `tags` for notes shown by Dataview.
+- Use `course` tags for course notes, plus consistent category and topic tags.
+- Label code fences, for example ` ```python `, ` ```bash `, or ` ```json `.
+- Use callouts for important warnings or decisions and checkboxes for learning actions.
+- Prefer updating the relevant topic index and linked notes over creating disconnected files.
 
-3. **Link Everything** - Connect models, views, templates, and APIs
-4. **Document Errors** - Keep a gotchas section for each project
-5. **Version Your Notes** - Note Django/Python versions for compatibility
+## Entry points
+
+- [[000 📇Index]] — overall hub and Dataview dashboards
+- [[06📓 Study/📓Study Notes]] — study database
+- [[Tech KB/000 - Tech Index]] — technology reference index
+- [[001 ✔️ToDo]] — tasks
+- [[002 💭Top of Mind]] — short-term thoughts
+- [[Study Notes Template and Plugin Cleanup Plan]] — planned improvements and configuration repair

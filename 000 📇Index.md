@@ -9,7 +9,6 @@ This is the entry point and central hub of the vault.
 [[001 ✔️ToDo]]
 [[002 💭Top of Mind]]
 [[090 🔖Bookmarks]]
-[[091 🔖Read Later]]
 [[📓Study Notes]]
 
 ---
@@ -18,9 +17,7 @@ This is the entry point and central hub of the vault.
 
 ### Knowledge & Learning
 [[🔍Interessts]]
-[[🧑People]]
 [[📓Study Notes]]
-[[📚 Books]]
 
 ### Projects
 [[🤹Projects]]
