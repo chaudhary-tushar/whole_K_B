@@ -65,7 +65,7 @@ async function doQuickCapture(choice) {
     if (await app.vault.adapter.exists(filePath)) {
         const file = await getFileByPath(filePath);
 
-        fileContent = await quickCaptureFileContentFormatter(choice, input, file);
+        const fileContent = await quickCaptureFileContentFormatter(choice, input, file);
 
         await app.vault.modify(file, fileContent);
     } else {
@@ -84,9 +84,9 @@ async function quickCaptureFileContentFormatter(choice, input, file) {
         return `${fileContent}\n${input}`;
 
     if (choice.insertAfter && typeof choice.insertAfter === "string") {
-        const targetRegex = new RegExp(`\s*${choice.insertAfter}\s*`)
+        const targetRegex = new RegExp(`\\s*${choice.insertAfter}\\s*`)
         const targetPosition = fileContent.split("\n").findIndex(line => targetRegex.test(line));
-        if (!targetPosition) throw error("insertAfter was given but line was not found.");
+        if (targetPosition === -1) throw error("insertAfter was given but line was not found.");
 
         return insertTextAfterPositionInBody(input, fileContent, targetPosition);
     }
@@ -107,7 +107,7 @@ function insertTextAfterPositionInBody(text, body, pos) {
 }
 
 async function getFrontmatterEndPosition(file) {
-    const fileCache = await this.app.metadataCache.getFileCache(file);
+    const fileCache = await app.metadataCache.getFileCache(file);
 
     if (!fileCache || !fileCache.frontmatter) {
         warn("could not get frontmatter. Maybe there isn't any.")
@@ -213,14 +213,14 @@ async function getTemplateData(templatePath) {
 }
 
 async function createFileWithInput(filePath, input) {
-    const dirName = filePath.match(/(.*)[\/\\]/)[1] || "";
+    const pathMatch = filePath.match(/(.*)[\/\\]/);
+    const dirName = pathMatch ? pathMatch[1] : "";
 
-    if (await app.vault.adapter.exists(dirName)) {
-        return await app.vault.create(filePath, input);
-    } else {
+    if (dirName && !(await app.vault.adapter.exists(dirName))) {
         await getOrCreateFolder(dirName);
-        return await app.vault.create(filePath, input)
     }
+
+    return await app.vault.create(filePath, input);
 }
 
 async function getOrCreateFolderForChoice(choice) {

@@ -1,4 +1,7 @@
 {
   "propertiesInDocument": "visible",
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "showLineNumber": false,
+  "showInlineTitle": false,
+  "readableLineLength": true
 }

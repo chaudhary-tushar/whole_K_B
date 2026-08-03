@@ -1,16 +1,39 @@
 <%*
-const tech = await tp.system.suggester("Technology name", [""]);
-const category = await tp.system.suggester("Category", ["Backend", "Frontend", "System", "Future"]);
-const status = await tp.system.suggester("Status", ["🟢 Active", "🟡 Learning", "🔵 Researching", "🔴 Deprecated"]);
-const proficiency = await tp.system.suggester("Proficiency", ["⭐ Beginner", "⭐⭐ Intermediate", "⭐⭐⭐ Advanced"]);
-const summary = await tp.system.prompt("One-line summary (no period)");
+const tech = await tp.system.prompt("Technology name", "", true);
+const techName = tech.trim();
+if (!techName) throw new Error("Technology name is required.");
 
+const categoryOptions = ["Backend", "Frontend", "System", "Future"];
+const category = await tp.system.suggester(
+  categoryOptions,
+  categoryOptions,
+  true,
+  "Select category"
+);
+
+const statusOptions = ["🟢 Active", "🟡 Learning", "🔵 Researching", "🔴 Deprecated"];
+const status = await tp.system.suggester(
+  statusOptions,
+  statusOptions,
+  true,
+  "Select status"
+);
+
+const proficiencyOptions = ["⭐ Beginner", "⭐⭐ Intermediate", "⭐⭐⭐ Advanced"];
+const proficiency = await tp.system.suggester(
+  proficiencyOptions,
+  proficiencyOptions,
+  true,
+  "Select proficiency"
+);
+
+const summary = await tp.system.prompt("One-line summary (no period)", "", true);
 const proficiencyValue = proficiency.includes("⭐⭐⭐") ? "⭐⭐⭐" : proficiency.includes("⭐⭐") ? "⭐⭐" : "⭐";
 
-await tp.file.rename(tech);
+await tp.file.rename(techName);
 %>
 ---
-tech: <% tech %>
+tech: <% techName %>
 category: <% category %>
 status: <% status %>
 proficiency: <% proficiencyValue %>
@@ -20,7 +43,7 @@ tags: [tech-kb, <% category.toLowerCase() %>]
 created: <% tp.date.now("YYYY-MM-DD") %>
 ---
 
-# <% tech %>
+# <% techName %>
 
 > <% summary %>
 

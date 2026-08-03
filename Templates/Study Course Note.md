@@ -1,17 +1,19 @@
-
 ---
-tech: Django
-course: Djago rest framework
-platform: Udemy
-started: 2026-05-03
-status: In Progress
 type: course-note
-tags: [study, course]
+category: AI
+tech: Topic name
+course: Course or resource title
+platform: Provider or source
+started: 2026-08-03
+status: in-progress
+tags: [study, course, ai, topic-tag]
 ---
 
-# Djago rest framework
+# Course or resource title
 
-**Tech:** `Django` | **Platform:** Udemy | **Started:** 2026-05-03
+[[06📓 Study/AI/Topic name/_Topic name Index|← Topic name index]]
+
+**Tech:** `Topic name` | **Platform:** Provider or source | **Started:** 2026-08-03
 
 ---
 
@@ -25,15 +27,15 @@ tags: [study, course]
 
 ## Module Notes
 
-### Module 1: [Title]
+### Module 1: Title
 
 **Key Concepts:**
--
+- 
 
 **Code Examples:**
 
-```
-paste code here
+```text
+Paste code or commands here.
 ```
 
 **My Notes:**
@@ -42,7 +44,7 @@ paste code here
 
 ## Key Takeaways
 
--
+- 
 
 ---
 

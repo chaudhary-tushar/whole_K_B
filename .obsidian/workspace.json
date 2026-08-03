@@ -80,33 +80,9 @@
               "icon": "lucide-file",
               "title": "Speckit & Open-Spec"
             }
-          },
-          {
-            "id": "8b6829bf042cdb3b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "scripts/Trials.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Trials"
-            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -311,12 +287,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8b6829bf042cdb3b",
+  "active": "02e13dda2a270ab1",
   "lastOpenFiles": [
-    "scripts/Trials.md",
     "06📓 Study/AI/Vibe Coding/Spec Driven Development/Speckit & Open-Spec.md",
-    "scripts/.md",
-    "Templates/Tech Entry.md",
+    "scripts/templater.md",
+    "temptrials.md",
     "Templates/TMP today.md",
     "Templates/TMP Source.md",
     "Templates/TMP Snippet.md",
@@ -326,6 +301,8 @@
     "Templates/TMP Code.md",
     "Templates/TMP book.md",
     "Templates/TMP  bit.md",
+    "scripts/.md",
+    "Templates/Tech Entry.md",
     "README.md",
     "000 📇Index.md",
     "Study Notes Template and Plugin Cleanup Plan.md",
@@ -338,7 +315,6 @@
     "02💡 Bits/Markdown.md",
     "02💡 Bits/Permanant Note.md",
     "02💡 Bits/Zettelkasten System.md",
-    "02💡 Bits/Science.md",
     "06📓 Study/AI/Vibe Coding/Spec Driven Development",
     "10 attachments/Pasted image 20210604082421.png",
     "10 attachments/Pasted image 20210604081812.png",
