@@ -1,0 +1,303 @@
+{
+  "main": {
+    "id": "1137bbf88bf03b46",
+    "type": "split",
+    "children": [
+      {
+        "id": "c4718f55e2e25309",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b208bf905484ed67",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_templates/Study Course Note.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Study Course Note"
+            }
+          },
+          {
+            "id": "2b1ca0c7434100c5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "06📓 Study/AI/Vibe Coding/AI MASTERY.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "AI MASTERY"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d208d44588fc7070",
+    "type": "split",
+    "children": [
+      {
+        "id": "d01ff938832e0efa",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "02e13dda2a270ab1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "523814a9d823d80c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "be3179616e08df7e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f749929942d480c7",
+    "type": "split",
+    "children": [
+      {
+        "id": "291ccd701cadd379",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "16857bff253995b4",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "README.md",
+                "collapseAll": false,
+                "extraContext": true,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for README"
+            }
+          },
+          {
+            "id": "565af9347f33b5b0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "06📓 Study/📓Study Notes.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "📓Study Notes"
+            }
+          },
+          {
+            "id": "96c3491475a20af0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "README.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from README"
+            }
+          },
+          {
+            "id": "cf39fde363d8b56a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "ef74fa0160083fef",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-ghost",
+              "title": "all-properties"
+            }
+          },
+          {
+            "id": "fcc60d3485f28d4b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "README.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of README"
+            }
+          },
+          {
+            "id": "049dc8e32e370d07",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 724.5,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-kindle-plugin:Sync your Kindle highlights": false,
+      "obsidian-extract-pdf-highlights:PDF Highlights": false,
+      "templater-obsidian:Templater": false,
+      "periodic-notes:Open today": false
+    }
+  },
+  "active": "2b1ca0c7434100c5",
+  "lastOpenFiles": [
+    "_templates/Study Course Note.md",
+    "06📓 Study/AI/Vibe Coding/_Vibe Coding Index.md",
+    "06📓 Study/AI/Vibe Coding/AI MASTERY.md",
+    "06📓 Study/AI/_AI Overview.md",
+    "06📓 Study/📓Study Notes.md",
+    "000 📇Index.md",
+    "090 🔖Bookmarks.md",
+    "README.md",
+    "QWEN.md",
+    "04🌍 Sources/How to read more books.md",
+    "091 🔖Read Later.md",
+    "05📚 Books/How to Read a Book – The Classic Guide to Intelligent Reading.md",
+    "05📚 Books/📚 Books.md",
+    "05📚 Books/How to Take Smart Notes – One Simple Technique to Boost Writing, Learning and Thinking – for Students, Academics and Nonfiction Book Writers.md",
+    "07📆 Journal/2021-01.md",
+    "06📓 Study/Research/Business/_Business Index.md",
+    "06📓 Study/Backend/Django/_Django Index.md",
+    "06📓 Study/Backend/Django REST Framework/_DRF Index.md",
+    "06📓 Study/Research/Brainstorming/Djago rest framework.md",
+    "06📓 Study/Research/Brainstorming/_Brainstorming Index.md.tmp.2661994.1777795103233",
+    "06📓 Study/Research/Brainstorming",
+    "06📓 Study/Research/Project Management/_Project Management Index.md",
+    "06📓 Study/Research/Project Management/_Project Management Index.md.tmp.2661994.1777795100576",
+    "06📓 Study/Research/Project Management",
+    "06📓 Study/Research/Plans/_Plans Index.md",
+    "06📓 Study/Research/Plans/_Plans Index.md.tmp.2661994.1777795097281",
+    "06📓 Study/Research/Plans",
+    "06📓 Study/Research/Startup/_Startup Index.md",
+    "06📓 Study/Research/Startup/_Startup Index.md.tmp.2661994.1777795095584",
+    "06📓 Study/Research/Startup",
+    "06📓 Study/Research/Business/_Business Index.md.tmp.2661994.1777795091277",
+    "06📓 Study/Research/Business",
+    "06📓 Study/AI/Claude API/_Claude API Index.md",
+    "06📓 Study/AI/MCP-ACP/_MCP-ACP Index.md",
+    "06📓 Study/AI/Prompt Engineering/_Prompt Engineering Index.md",
+    "06📓 Study/AI/RAG/_RAG Index.md",
+    "Untitled.canvas",
+    "10 attachments/Pasted image 20210604082421.png",
+    "10 attachments/Pasted image 20210604081812.png"
+  ]
+}
