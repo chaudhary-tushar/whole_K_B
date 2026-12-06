@@ -19,6 +19,7 @@ This is the entry point and central hub of the vault.
 [[🔍Interessts]]
 [[📓Study Notes]]
 
+
 ### Projects
 [[🤹Projects]]
 

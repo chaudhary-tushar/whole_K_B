@@ -1,1 +1,4 @@
-{"twemojiActive":false}
+{
+  "twitterEmojiActive": true,
+  "twemojiActive": false
+}

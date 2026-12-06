@@ -1,0 +1,6 @@
+[
+    { "name": "PROJECTS", "path": "02-Proyectos/Proyectos-Dashboard", "icon": "🚀", "desc": "Create and innovate", "image": "assets/proyectos.jpg", "color": "#FF006E" },
+    { "name": "STUDIES", "path": "estudios/Dashboard Estudios", "icon": "📚", "desc": "Learn and grow", "image": "assets/estudio.jpg", "color": "#8338EC" },
+    { "name": "GYM", "path": "04-Gym/Gym-Dashboard", "icon": "💪", "desc": "Train and overcome", "image": "assets/gym.jpg", "color": "#3A86FF" },
+    { "name": "LEISURE", "path": "05-Ocio/Ocio Dashboard", "icon": "🎮", "desc": "Enjoy and relax", "image": "assets/ocio.png", "color": "#06FFB4" }
+]

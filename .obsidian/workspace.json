@@ -8,30 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b208bf905484ed67",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Study Notes Template and Plugin Cleanup Plan.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Study Notes Template and Plugin Cleanup Plan"
-            }
-          },
-          {
             "id": "93daaea5decc43e0",
             "type": "leaf",
             "pinned": true,
@@ -58,14 +34,15 @@
             }
           },
           {
-            "id": "b12ea65f4e70c255",
+            "id": "6eb1e8553862c537",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
-                "file": "06📓 Study/AI/Vibe Coding/Spec Driven Development/Speckit & Open-Spec.md",
-                "mode": "source",
-                "source": false,
+                "file": "Dashboard-Brutalist.md",
+                "mode": "preview",
+                "source": true,
                 "backlinks": true,
                 "backlinkOpts": {
                   "collapseAll": false,
@@ -77,12 +54,13 @@
                   "unlinkedCollapsed": true
                 }
               },
+              "pinned": true,
               "icon": "lucide-file",
-              "title": "Speckit & Open-Spec"
+              "title": "Dashboard-Brutalist"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -141,7 +119,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 249
   },
   "right": {
     "id": "f749929942d480c7",
@@ -157,7 +135,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
+                "file": "Dashboard-Brutalist.md",
                 "collapseAll": false,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -167,31 +145,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for README"
-            }
-          },
-          {
-            "id": "565af9347f33b5b0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "06📓 Study/📓Study Notes.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "📓Study Notes"
+              "title": "Backlinks"
             }
           },
           {
@@ -200,12 +154,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "README.md",
+                "file": "Dashboard-Brutalist.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from README"
+              "title": "Outgoing links"
             }
           },
           {
@@ -233,8 +187,8 @@
                 "showSearch": false,
                 "searchQuery": ""
               },
-              "icon": "lucide-ghost",
-              "title": "all-properties"
+              "icon": "lucide-archive",
+              "title": "All properties"
             }
           },
           {
@@ -243,13 +197,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "Dashboard-Brutalist.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of README"
+              "title": "Outline"
             }
           },
           {
@@ -258,16 +212,40 @@
             "state": {
               "type": "calendar",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "calendar"
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          },
+          {
+            "id": "f2e9b2d958fb4641",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "bc8c27c0c0228cac",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
-    "width": 724.5,
+    "width": 717,
     "collapsed": true
   },
   "left-ribbon": {
@@ -280,53 +258,51 @@
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "table-editor-obsidian:Advanced Tables Toolbar": false,
-      "obsidian-kindle-plugin:Sync your Kindle highlights": false,
-      "obsidian-extract-pdf-highlights:PDF Highlights": false,
-      "periodic-notes:Open today": false,
       "templater-obsidian:Templater": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "periodic-notes:Open today": false
     }
   },
-  "active": "02e13dda2a270ab1",
+  "active": "6eb1e8553862c537",
   "lastOpenFiles": [
+    "02-Proyectos/Proyectos-Dashboard.md",
+    "Dashboard-Brutalist copy.md",
+    "Dashboard-Brutalist.md",
+    "trial.js",
+    "QWEN.md",
+    "README.md",
+    "000 📇Index.md",
+    "01-Inbox/Inbox-Dashboard.md",
+    "Templates/Tech Entry.md",
+    "05-Ocio/Ocio Dashboard.md",
+    "Templates/TMP Code.md",
     "06📓 Study/AI/Vibe Coding/Spec Driven Development/Speckit & Open-Spec.md",
+    "🤹Projects.md",
+    "04-Gym/Gym-Dashboard.md",
+    "01-Inbox",
+    "05-Ocio",
+    "04-Gym",
+    "estudios/Dashboard Estudios.md",
+    "estudios",
+    "02-Proyectos",
+    "06📓 Study/📓Study Notes.md",
+    "Study Notes Template and Plugin Cleanup Plan.md",
+    "090 🔖Bookmarks.md",
+    "002 💭Top of Mind.md",
+    "001 ✔️ToDo.md",
+    "02💡 Bits/📃bit notes.md",
     "scripts/templater.md",
     "temptrials.md",
     "Templates/TMP today.md",
     "Templates/TMP Source.md",
     "Templates/TMP Snippet.md",
     "Templates/TMP Meeting.md",
-    "Templates/TMP Knowledge Base.md",
-    "Templates/TMP Daily.md",
-    "Templates/TMP Code.md",
-    "Templates/TMP book.md",
-    "Templates/TMP  bit.md",
-    "scripts/.md",
-    "Templates/Tech Entry.md",
-    "README.md",
-    "000 📇Index.md",
-    "Study Notes Template and Plugin Cleanup Plan.md",
-    "03🧰 KnowledgeBase/Obidian Query Language.md",
-    "001 ✔️ToDo.md",
-    "Templates/Study Course Note.md",
-    "02💡 Bits/🔍Interessts.md",
-    "02💡 Bits/Atomic Notes.md",
-    "02💡 Bits/IT.md",
-    "02💡 Bits/Markdown.md",
-    "02💡 Bits/Permanant Note.md",
-    "02💡 Bits/Zettelkasten System.md",
     "06📓 Study/AI/Vibe Coding/Spec Driven Development",
     "10 attachments/Pasted image 20210604082421.png",
     "10 attachments/Pasted image 20210604081812.png",
     "06📓 Study/Research/Brainstorming/_Brainstorming Index.md.tmp.2661994.1777795103233",
     "06📓 Study/Research/Brainstorming",
     "06📓 Study/Research/Project Management/_Project Management Index.md.tmp.2661994.1777795100576",
-    "06📓 Study/Research/Project Management",
-    "06📓 Study/Research/Plans/_Plans Index.md.tmp.2661994.1777795097281",
-    "06📓 Study/Research/Plans",
-    "06📓 Study/Research/Startup/_Startup Index.md.tmp.2661994.1777795095584",
-    "06📓 Study/Research/Startup",
-    "06📓 Study/Research/Business/_Business Index.md.tmp.2661994.1777795091277",
     "Untitled.canvas"
   ]
 }

@@ -1,5 +1,9 @@
 {
   "theme": "obsidian",
-  "cssTheme": "",
-  "accentColor": ""
+  "cssTheme": "Catppuccin",
+  "accentColor": "",
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "Dashboard-Brutalist"
+  ]
 }

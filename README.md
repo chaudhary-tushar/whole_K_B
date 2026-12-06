@@ -3,6 +3,7 @@
 This Obsidian vault supports technical learning, course notes, reusable engineering knowledge, and project documentation. It began as a Django/web-development second brain and now has a structured study database for FrontEnd, Backend, System, Research, and AI topics.
 
 Start at [[000 📇Index]], the central hub for lists, maps, study notes, and Dataview dashboards.
+if need to edit the dashboard goto - https://github.com/InlitX/Obsidian-Dashboard-Gallery/blob/main/dashboards/Dashboard-Brutalist.md
 
 ## Current structure
 
