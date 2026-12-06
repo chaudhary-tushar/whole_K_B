@@ -322,7 +322,7 @@ createButton.onclick = () => {
 
     const newCard = { name, desc, path, icon, color, image };
     brutalistCards.push(newCard);
-    saveCards();
+    saveVaultCards(brutalistCards);
     renderMainCards();
     document.body.removeChild(modal);
     window.showBrutalistAlert(
@@ -478,7 +478,7 @@ window.editMainCard = () => {
     currentEditMainCard.icon = icon;
     currentEditMainCard.color = color;
     currentEditMainCard.image = image;
-
+    saveVaultCards();
     renderMainCards();
     document.body.removeChild(modal);
     currentEditMainCard = null;
@@ -501,6 +501,7 @@ window.deleteMainCard = () => {
 
   if (index > -1) {
     brutalistCards.splice(index, 1);
+    saveVaultCards(brutalistCards);
     renderMainCards();
 
     const existingMenu = document.querySelector(".main-card-context-menu");

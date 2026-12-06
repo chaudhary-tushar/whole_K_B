@@ -19,6 +19,8 @@ createButton.innerHTML = `
     <div class="home-final-button-text">+</div>
 `;
 
+await saveVaultCards();
+
 // Hover effects
 createButton.onmouseover = () => {
   createButton.style.transform = "rotate(-2deg) scale(1.15) translateY(-2px)";
@@ -316,7 +318,7 @@ createButton.onclick = () => {
 
     const newCard = { name, desc, path, icon, color, image };
     brutalistCards.push(newCard);
-    saveCards();
+    saveVaultCards(list = brutalistCards);
     renderMainCards();
     document.body.removeChild(modal);
     window.showBrutalistAlert(

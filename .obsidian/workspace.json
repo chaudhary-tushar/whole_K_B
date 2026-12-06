@@ -34,7 +34,7 @@
             }
           },
           {
-            "id": "6eb1e8553862c537",
+            "id": "ad790e69774f6189",
             "type": "leaf",
             "pinned": true,
             "state": {
@@ -42,7 +42,7 @@
               "state": {
                 "file": "Dashboard-Brutalist.md",
                 "mode": "preview",
-                "source": true,
+                "source": false,
                 "backlinks": true,
                 "backlinkOpts": {
                   "collapseAll": false,
@@ -80,7 +80,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false,
+                "autoReveal": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -239,9 +239,21 @@
               "icon": "lucide-git-fork",
               "title": "Graph view"
             }
+          },
+          {
+            "id": "4ef4cd3a9ab1755d",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "Dashboard-Brutalist.md"
+              },
+              "icon": "lucide-info",
+              "title": "File properties"
+            }
           }
         ],
-        "currentTab": 7
+        "currentTab": 8
       }
     ],
     "direction": "horizontal",
@@ -263,15 +275,26 @@
       "periodic-notes:Open today": false
     }
   },
-  "active": "6eb1e8553862c537",
+  "active": "ad790e69774f6189",
   "lastOpenFiles": [
-    "02-Proyectos/Proyectos-Dashboard.md",
-    "Dashboard-Brutalist copy.md",
+    "05 Freak/Fun-Dashboard.md",
     "Dashboard-Brutalist.md",
-    "trial.js",
+    "04 Life/Life-Dashboard.md",
+    "06📓 Study/Dashboard.md",
+    "02 Projects/Projects-Dashboard.md",
+    "00📬 Inbox/Inbox-Dashboard.md",
+    "04 Life",
+    "02 Projects",
+    "00📬 Inbox",
     "QWEN.md",
     "README.md",
+    "Study Notes Template and Plugin Cleanup Plan.md",
     "000 📇Index.md",
+    "05 Freak",
+    "00 📬 Inbox",
+    "02-Proyectos/Proyectos-Dashboard.md",
+    "Dashboard-Brutalist copy.md",
+    "trial.js",
     "01-Inbox/Inbox-Dashboard.md",
     "Templates/Tech Entry.md",
     "05-Ocio/Ocio Dashboard.md",
@@ -284,25 +307,14 @@
     "04-Gym",
     "estudios/Dashboard Estudios.md",
     "estudios",
-    "02-Proyectos",
     "06📓 Study/📓Study Notes.md",
-    "Study Notes Template and Plugin Cleanup Plan.md",
     "090 🔖Bookmarks.md",
     "002 💭Top of Mind.md",
     "001 ✔️ToDo.md",
     "02💡 Bits/📃bit notes.md",
     "scripts/templater.md",
-    "temptrials.md",
-    "Templates/TMP today.md",
-    "Templates/TMP Source.md",
-    "Templates/TMP Snippet.md",
-    "Templates/TMP Meeting.md",
-    "06📓 Study/AI/Vibe Coding/Spec Driven Development",
     "10 attachments/Pasted image 20210604082421.png",
     "10 attachments/Pasted image 20210604081812.png",
-    "06📓 Study/Research/Brainstorming/_Brainstorming Index.md.tmp.2661994.1777795103233",
-    "06📓 Study/Research/Brainstorming",
-    "06📓 Study/Research/Project Management/_Project Management Index.md.tmp.2661994.1777795100576",
     "Untitled.canvas"
   ]
 }

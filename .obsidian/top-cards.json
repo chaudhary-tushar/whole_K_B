@@ -1,6 +1,42 @@
 [
-    { "name": "PROJECTS", "path": "02-Proyectos/Proyectos-Dashboard", "icon": "🚀", "desc": "Create and innovate", "image": "assets/proyectos.jpg", "color": "#FF006E" },
-    { "name": "STUDIES", "path": "estudios/Dashboard Estudios", "icon": "📚", "desc": "Learn and grow", "image": "assets/estudio.jpg", "color": "#8338EC" },
-    { "name": "GYM", "path": "04-Gym/Gym-Dashboard", "icon": "💪", "desc": "Train and overcome", "image": "assets/gym.jpg", "color": "#3A86FF" },
-    { "name": "LEISURE", "path": "05-Ocio/Ocio Dashboard", "icon": "🎮", "desc": "Enjoy and relax", "image": "assets/ocio.png", "color": "#06FFB4" }
+  {
+    "name": "INBOX",
+    "path": "00📬 Inbox/Inbox-Dashboard",
+    "icon": "📬",
+    "desc": "Capture and Optimize",
+    "image": "assets/proyectos.jpg",
+    "color": "#FFD700"
+  },
+  {
+    "name": "PROJECTS",
+    "path": "02 Projects/Projects-Dashboard",
+    "icon": "🚀",
+    "desc": "Create and innovate",
+    "image": "assets/proyectos.jpg",
+    "color": "#FF006E"
+  },
+  {
+    "name": "STUDIES",
+    "path": "06📓 Study/Dashboard",
+    "icon": "📚",
+    "desc": "Learn and grow",
+    "image": "assets/estudio.jpg",
+    "color": "#8338EC"
+  },
+  {
+    "name": "UPGRADE",
+    "path": "04 Life/Life-Dashboard",
+    "icon": "💪",
+    "desc": "Heart & Body, Mind & Soul",
+    "image": "assets/gym.jpg",
+    "color": "#3A86FF"
+  },
+  {
+    "name": "LEISURE",
+    "path": "05 Freak/Fun-Dashboard",
+    "icon": "🎮",
+    "desc": "Enjoy and relax",
+    "image": "assets/ocio.png",
+    "color": "#06FFB4"
+  }
 ]
